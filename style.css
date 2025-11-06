@@ -1,0 +1,168 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #1e1e1e;
+  color: #f0f0f0;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #121212;
+  padding: 20px;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.5em;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  margin-top: 15px;
+}
+
+nav li {
+  margin: 0 15px;
+}
+
+nav a {
+  color: #00ff99;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #ffffff;
+}
+
+main {
+  padding: 40px;
+  max-width: 900px;
+  margin: auto;
+}
+
+footer {
+  background-color: #121212;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+}
+
+h2 {
+  text-align: center;
+}
+
+.centered {
+  text-align: center;
+  list-style-type: none;
+  margin-bottom: 10px;
+}
+
+ul.centered {
+  list-style-type: none;
+}
+
+
+
+
+
+body.home {
+  background: url('Images/weapons.png') no-repeat center center fixed;
+  background-size: cover;
+}
+
+body, html {
+  height: 100%;
+}
+* {
+  box-sizing: border-box;
+}
+
+.bg-imagesmp {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url('Images/smp.png');
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  filter: blur(6px);
+  -webkit-filter: blur(6px);
+  z-index: -1;
+}
+
+.bg-imagecrystal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url('Images/crystal.png');
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  filter: blur(6px);
+  -webkit-filter: blur(6px);
+  z-index: -1;
+}
+
+.bg-imagemace {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url('Images/mace.png');
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  filter: blur(6px);
+  -webkit-filter: blur(6px);
+  z-index: -1;
+}
+
+.bg-imagegallery {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url('Images/view.webp');
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  filter: blur(6px);
+  -webkit-filter: blur(6px);
+  z-index: -1;
+}
+
+.video-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+body.pot {
+  background: url('') no-repeat center center fixed;
+  background-size: cover;
+}
+
+body.axe {
+  background: url('') no-repeat center center fixed;
+  background-size: cover;
+}
+
+.tmargin{
+  margin-top: 75px;
+}
+
+header, main, footer {
+  position: relative;
+  z-index: 1;
+}
